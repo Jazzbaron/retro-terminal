@@ -1,0 +1,14 @@
+{
+  "name": "retro-terminal",
+  "description": "Retro theme mods for the Claude desktop app.",
+  "owner": {
+    "name": "Jazzbaron"
+  },
+  "plugins": [
+    {
+      "name": "retro-terminal",
+      "source": "./",
+      "description": "Three retro looks for the Claude desktop app: 90s DOS, a classic late-90s desktop on a CRT, and an amber monitor."
+    }
+  ]
+}

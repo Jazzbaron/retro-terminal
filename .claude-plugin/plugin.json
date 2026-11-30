@@ -1,0 +1,8 @@
+{
+  "name": "retro-terminal",
+  "version": "0.2.0",
+  "description": "Three retro looks for the Claude desktop app: a classic late-90s desktop on a CRT, 90s DOS, and an amber monitor. Same layout, switch with /retro.",
+  "author": {
+    "name": "Jazzbaron"
+  }
+}
